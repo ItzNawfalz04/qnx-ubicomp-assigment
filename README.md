@@ -21,8 +21,6 @@ qnx-ubicomp-assignment/
 └── qnx_resolution.kev          # QNX System Profiler kernel trace log
 ```
 
-> **Note for Git:** It is recommended to add `bin/` to your `.gitignore` so compiled binaries are built locally rather than tracked in version control.
-
 ## 🏗️ System Architecture
 
 1. **Sensor & Actuator Node (`sensor_actuator`):** Periodically samples environmental data and executes actuation commands within deterministic real-time constraints.

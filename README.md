@@ -1,3 +1,14 @@
+# Ubiquitous Computing Assignment Details
+
+**SCSE3143 - UBIQUITOUS COMPUTING (SECTION 04)**   
+
+**Lecturer:** PROF. TS. DR DAYANG NORHAYATI BTE. ABANG JAWAWI  
+
+Group Members (Group APASEH):  
+1. MUHAMMAD NAWFAL BIN MOHD SHAIFUDDIN (A25CS0109)  
+2. MUHAMMAD MIRZA HASIF BIN MOHD FAHMI (A25CS0108)   
+3. MUHAMMAD FARIHIN BIN SALEH (A25CS0102)   
+
 # QNX Ubiquitous Computing Assignment
 
 A real-time, distributed Ubiquitous Computing (UbiComp) system built on **QNX Neutrino RTOS**. This project demonstrates secure Inter-Process Communication (IPC), deterministic sensor/actuator control, remote telemetry streaming, and host-side visualization.
